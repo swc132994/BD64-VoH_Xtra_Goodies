@@ -186,6 +186,11 @@ brightmap sprite 10KPZ0		{map "BRIGHTMAPS/10k/10KPZ0_BR.png"}
 brightmap sprite 10KIA0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KIB0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KIC0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
+brightmap sprite 10KID0		{map "BRIGHTMAPS/10k/10KID0_BR.png" Disablefullbright}
+brightmap sprite 10KIE0		{map "BRIGHTMAPS/10k/10KIE0_BR.png" Disablefullbright}
+brightmap sprite 10KIF0		{map "BRIGHTMAPS/10k/10KIF0_BR.png" Disablefullbright}
+brightmap sprite 10KIG0		{map "BRIGHTMAPS/10k/10KIG0_BR.png" Disablefullbright}
+brightmap sprite 10KIH0		{map "BRIGHTMAPS/10k/10KIH0_BR.png" Disablefullbright}
 brightmap sprite 10KRA0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KRB0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KRC0		{map "BRIGHTMAPS/10k/10KRC0_BR.png" Disablefullbright}
