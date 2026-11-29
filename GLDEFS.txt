@@ -183,29 +183,28 @@ brightmap sprite FLMGE0		{map "BRIGHTMAPS/Flamethrower/FLMGE0_BR.png" Disableful
 
 // BFG10k
 brightmap sprite 10KPZ0		{map "BRIGHTMAPS/10k/10KPZ0_BR.png"}
+
 brightmap sprite 10KIA0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KIB0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KIC0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
+brightmap sprite 10KID0		{map "BRIGHTMAPS/10k/10KID0_BR.png" Disablefullbright}
+brightmap sprite 10KIE0		{map "BRIGHTMAPS/10k/10KIE0_BR.png" Disablefullbright}
+brightmap sprite 10KIF0		{map "BRIGHTMAPS/10k/10KIF0_BR.png" Disablefullbright}
+brightmap sprite 10KIG0		{map "BRIGHTMAPS/10k/10KIG0_BR.png" Disablefullbright}
+brightmap sprite 10KIH0		{map "BRIGHTMAPS/10k/10KIH0_BR.png" Disablefullbright}
+
+brightmap sprite 10KEA0		{map "BRIGHTMAPS/10k/10KRF0_BR.png" Disablefullbright}
+brightmap sprite 10KEB0		{map "BRIGHTMAPS/10k/10KEB0_BR.png" Disablefullbright}
+brightmap sprite 10KEC0		{map "BRIGHTMAPS/10k/10KEC0_BR.png" Disablefullbright}
+brightmap sprite 10KED0		{map "BRIGHTMAPS/10k/10KED0_BR.png" Disablefullbright}
+
 brightmap sprite 10KRA0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KRB0		{map "BRIGHTMAPS/10k/10KIA0_BR.png" Disablefullbright}
 brightmap sprite 10KRC0		{map "BRIGHTMAPS/10k/10KRC0_BR.png" Disablefullbright}
 brightmap sprite 10KRD0		{map "BRIGHTMAPS/10k/10KRC0_BR.png" Disablefullbright}
 brightmap sprite 10KRE0		{map "BRIGHTMAPS/10k/10KRE0_BR.png" Disablefullbright}
 brightmap sprite 10KRF0		{map "BRIGHTMAPS/10k/10KRF0_BR.png" Disablefullbright}
-brightmap sprite 10KFA0		{map "BRIGHTMAPS/10k/10KFA0_BR.png" Disablefullbright}
-brightmap sprite 10KFB0		{map "BRIGHTMAPS/10k/10KFB0_BR.png" Disablefullbright}
-brightmap sprite 10KFC0		{map "BRIGHTMAPS/10k/10KFC0_BR.png" Disablefullbright}
-brightmap sprite 10KFD0		{map "BRIGHTMAPS/10k/10KFD0_BR.png" Disablefullbright}
-brightmap sprite 10KFE0		{map "BRIGHTMAPS/10k/10KFE0_BR.png" Disablefullbright}
-brightmap sprite 10KYA0		{map "BRIGHTMAPS/10k/10KYA0_BR.png" Disablefullbright}
-brightmap sprite 10KYB0		{map "BRIGHTMAPS/10k/10KYB0_BR.png" Disablefullbright}
-brightmap sprite 10KYC0		{map "BRIGHTMAPS/10k/10KYC0_BR.png" Disablefullbright}
-brightmap sprite 10KYD0		{map "BRIGHTMAPS/10k/10KYD0_BR.png" Disablefullbright}
-brightmap sprite 10KYE0		{map "BRIGHTMAPS/10k/10KRF0_BR.png" Disablefullbright}
-brightmap sprite 10KEA0		{map "BRIGHTMAPS/10k/10KRF0_BR.png" Disablefullbright}
-brightmap sprite 10KEB0		{map "BRIGHTMAPS/10k/10KEB0_BR.png" Disablefullbright}
-brightmap sprite 10KEC0		{map "BRIGHTMAPS/10k/10KEC0_BR.png" Disablefullbright}
-brightmap sprite 10KED0		{map "BRIGHTMAPS/10k/10KED0_BR.png" Disablefullbright}
+
 brightmap sprite 10KSA0		{map "BRIGHTMAPS/10k/10KRF0_BR.png" Disablefullbright}
 brightmap sprite 10KSB0		{map "BRIGHTMAPS/10k/10KEB0_BR.png" Disablefullbright}
 brightmap sprite 10KSC0		{map "BRIGHTMAPS/10k/10KEC0_BR.png" Disablefullbright}
