@@ -57,19 +57,6 @@ brightmap sprite 5NIZD0	{map "BRIGHTMAPS/Sniper/SNIZA0_BR.png" Disablefullbright
 brightmap sprite 5NIZE0	{map "BRIGHTMAPS/Sniper/SNIZA0_BR.png" Disablefullbright}
 brightmap sprite 5NIZF0	{map "BRIGHTMAPS/Sniper/SNIZA0_BR.png" Disablefullbright}
 
-//Grenade Launcher
-brightmap sprite GRLFA0	{map "BRIGHTMAPS/NadeLauncher/GRLFA0_BR.png" Disablefullbright}
-brightmap sprite GRLFB0	{map "BRIGHTMAPS/NadeLauncher/GRLFB0_BR.png" Disablefullbright}
-brightmap sprite GRLFC0	{map "BRIGHTMAPS/NadeLauncher/GRLFC0_BR.png" Disablefullbright}
-brightmap sprite GRLFD0	{map "BRIGHTMAPS/NadeLauncher/GRLFD0_BR.png" Disablefullbright}
-brightmap sprite GRLFE0	{map "BRIGHTMAPS/NadeLauncher/GRLFE0_BR.png" Disablefullbright}
-
-brightmap sprite GRLVA0	{map "BRIGHTMAPS/NadeLauncher/GRLVA0_BR.png"}
-brightmap sprite GRLVB0	{map "BRIGHTMAPS/NadeLauncher/GRLVB0_BR.png"}
-brightmap sprite GRLVC0	{map "BRIGHTMAPS/NadeLauncher/GRLVC0_BR.png"}
-brightmap sprite GRLVD0	{map "BRIGHTMAPS/NadeLauncher/GRLVD0_BR.png"}
-brightmap sprite GRLVE0	{map "BRIGHTMAPS/NadeLauncher/GRLVE0_BR.png"}
-
 //Nailgun
 brightmap sprite NLLAB0		{map "BRIGHTMAPS/Nailgun/NLLAB0_BR.png" Disablefullbright}
 brightmap sprite NLLAC0		{map "BRIGHTMAPS/Nailgun/NLLAC0_BR.png" Disablefullbright}
