@@ -58,12 +58,6 @@ brightmap sprite 5NIZE0	{map "BRIGHTMAPS/Sniper/SNIZA0_BR.png" Disablefullbright
 brightmap sprite 5NIZF0	{map "BRIGHTMAPS/Sniper/SNIZA0_BR.png" Disablefullbright}
 
 //Nailgun
-brightmap sprite NLLAB0		{map "BRIGHTMAPS/Nailgun/NLLAB0_BR.png" Disablefullbright}
-brightmap sprite NLLAC0		{map "BRIGHTMAPS/Nailgun/NLLAC0_BR.png" Disablefullbright}
-brightmap sprite NLLAD0		{map "BRIGHTMAPS/Nailgun/NLLAD0_BR.png" Disablefullbright}
-brightmap sprite NLLAF0		{map "BRIGHTMAPS/Nailgun/NLLAF0_BR.png" Disablefullbright}
-brightmap sprite NLLAG0		{map "BRIGHTMAPS/Nailgun/NLLAG0_BR.png" Disablefullbright}
-brightmap sprite NLLAH0		{map "BRIGHTMAPS/Nailgun/NLLAH0_BR.png" Disablefullbright}
 brightmap sprite NBOXB0		{map "BRIGHTMAPS/Nailgun/NBOXB0_BR.png"}
 brightmap sprite NLMGI0		{map "BRIGHTMAPS/Nailgun/NLMGI0_BR.png"}
 
