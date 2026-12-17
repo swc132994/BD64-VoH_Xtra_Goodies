@@ -151,8 +151,10 @@ brightmap sprite NUKGC0		{map "BRIGHTMAPS/Nuker/NUKGC0_BR.png"}
 brightmap sprite NUKGD0		{map "BRIGHTMAPS/Nuker/NUKGD0_BR.png"}
 brightmap sprite NUKGE0		{map "BRIGHTMAPS/Nuker/NUKGE0_BR.png"}
 brightmap sprite NUKGF0		{map "BRIGHTMAPS/Nuker/NUKGF0_BR.png"}
-brightmap sprite NUKGG0		{map "BRIGHTMAPS/Nuker/NUKGG0_BR.png" Disablefullbright}
-brightmap sprite NUKGH0		{map "BRIGHTMAPS/Nuker/NUKGH0_BR.png"}
+brightmap sprite NUKGN0		{map "BRIGHTMAPS/Nuker/NUKGN0_BR.png"}
+brightmap sprite NUKGO0		{map "BRIGHTMAPS/Nuker/NUKGO0_BR.png"}
+brightmap sprite NUKGP0		{map "BRIGHTMAPS/Nuker/NUKGP0_BR.png"}
+
 brightmap sprite NUKWA0		{map "BRIGHTMAPS/Nuker/NUKWA0_BR.png"}
 
 // Flamethrower
