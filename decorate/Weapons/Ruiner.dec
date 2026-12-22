@@ -259,7 +259,7 @@ Speed 45
 	States
 	{
 	Spawn:
-		ARRW A 1 Bright A_SpawnItemEx("LensFlareProjectileGreen")
+		ARRW A 1 Bright
 		Loop
 	XDeath:
 		TNT1 A 0 A_GiveToTarget("Health",Random(0,1))

@@ -226,14 +226,14 @@ object 64PlayerLavaNail
 pointlight ACIDARROW
 {
 color 0.0 1.0 0.0
-size 56
+size 40
 }
 
 flickerlight ACIDARROW_X1
 {
 color 0.2 1.0 0.2
 size 64
-secondarySize 72
+secondarySize 48
 chance 0.3
 }
 
@@ -241,7 +241,7 @@ flickerlight ACIDARROW_X2
 {
 color 0.3 1.0 0.3
 size 80
-secondarySize 88
+secondarySize 56
 chance 0.3
 }
 
@@ -249,7 +249,7 @@ flickerlight ACIDARROW_X3
 {
 color 0.5 1.0 0.5
 size 96
-secondarySize 104
+secondarySize 64
 chance 0.3
 }
 
@@ -257,14 +257,14 @@ flickerlight ACIDARROW_X4
 {
 color 0.2 0.7 0.2
 size 96
-secondarySize 104
+secondarySize 72
 chance 0.3
 }
 flickerlight ACIDARROW_X5
 {
 color 0.1 0.3 0.1
 size 96
-secondarySize 104
+secondarySize 80
 chance 0.3
 }
 
